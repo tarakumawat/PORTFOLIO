@@ -132,10 +132,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </article>
     <article class="card">
       <h3>Windows Endpoint Compromise Investigation</h3>
-      <p><span class="label">Situation.</span> Investigated repeated network disruption and suspicious outbound activity associated with a Windows endpoint.</p>
-      <p><span class="label">What I did.</span> Correlated FortiGate traffic logs with the affected endpoint, identified a suspicious unsigned executable in a public user directory and a related Windows Registry Run entry, then isolated the endpoint and reinstalled Windows as part of remediation. Monitored network activity after containment.</p>
-      <p><span class="label">Takeaway.</span> The findings indicated suspected malware-related activity and a possible persistence mechanism. The precise initial access method and full malware attribution were not confirmed.</p>
-      <div class="tags"><span>Windows Endpoint</span><span>FortiGate Logs</span><span>Registry Persistence</span><span>Containment</span><span>Root Cause Investigation</span></div>
+      <p><span class="label">Situation.</span> Several business websites became unreachable from the office network, while they remained accessible over mobile data. The issue appeared to affect the office's shared public IP.</p>
+      <p><span class="label">What I did.</span> Ruled out DNS as the immediate cause, tested connectivity from the FortiGate, and compared firewall logs. An export of 8,000 log entries over 17 seconds showed one endpoint generating about 84% of the entries and contacting thousands of destinations. I traced the activity to an unusual program running from a user-writable public folder, preserved available evidence, isolated the endpoint and reinstalled Windows. I then monitored connectivity and restored only required documents.</p>
+      <p><span class="label">Takeaway.</span> The evidence pointed to suspicious automated activity from one endpoint that may have damaged the reputation of the office's shared public IP. The exact initial access method, program purpose and reason each website blocked the IP were not conclusively established.</p>
+      <p><a href="https://medium.com/@kumawattara1213/how-one-computer-got-our-whole-office-blocked-from-the-internet-9c4ed2757a7b" target="_blank" rel="noopener">Read the full investigation on Medium</a></p>
+      <div class="tags"><span>FortiGate Log Analysis</span><span>Windows Investigation</span><span>Network Behaviour</span><span>Endpoint Isolation</span><span>Evidence Preservation</span><span>Incident Response</span></div>
     </article>
   </div>
 </div></section>
