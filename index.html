@@ -130,6 +130,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p><span class="label">Takeaway.</span> Read the anomaly logs before changing anything.</p>
       <div class="tags"><span>FortiGate 80F</span><span>DoS policy</span><span>MITRE ATT&amp;CK T1498</span></div>
     </article>
+    <article class="card">
+      <h3>Windows Endpoint Compromise Investigation</h3>
+      <p><span class="label">Situation.</span> Investigated repeated network disruption and suspicious outbound activity associated with a Windows endpoint.</p>
+      <p><span class="label">What I did.</span> Correlated FortiGate traffic logs with the affected endpoint, identified a suspicious unsigned executable in a public user directory and a related Windows Registry Run entry, then isolated the endpoint and reinstalled Windows as part of remediation. Monitored network activity after containment.</p>
+      <p><span class="label">Takeaway.</span> The findings indicated suspected malware-related activity and a possible persistence mechanism. The precise initial access method and full malware attribution were not confirmed.</p>
+      <div class="tags"><span>Windows Endpoint</span><span>FortiGate Logs</span><span>Registry Persistence</span><span>Containment</span><span>Root Cause Investigation</span></div>
+    </article>
   </div>
 </div></section>
 
